@@ -1,0 +1,36 @@
+# Credenciais e segredos (NUNCA versionar)
+.env
+.env.*
+*.key
+*.pem
+service-account*.json
+*serviceaccount*.json
+gcp-key*.json
+.firebase/
+firebase-debug.log
+.firebaserc.local
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/
+npm-debug.log*
+dist/
+.cache/
+
+# Dados intermediários grandes / inventário com caminhos locais
+data/raw/
+data/processed/*.tmp
+
+# Imagens originais (nunca copiadas para o repo; ficam na pasta original)
+fotos capas dos livros/
+
+# Sistema
+Thumbs.db
+.DS_Store
+desktop.ini

@@ -1,0 +1,18 @@
+{
+  "name": "bibliotecadohendrigo-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Biblioteca do Hendrigo — acervo pessoal online, catálogo estático gerado a partir das capas dos livros e enriquecido com fontes bibliográficas públicas.",
+  "type": "module",
+  "scripts": {
+    "dev": "python -m http.server 5173 --directory public",
+    "build:data": "python scripts/06_build_catalog.py",
+    "build": "npm run build:data",
+    "start": "npm run dev",
+    "deploy": "firebase deploy --only hosting"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}

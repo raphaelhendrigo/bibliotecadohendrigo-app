@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biblioteca do Hendrigo</title>
+  <meta name="description" content="Catálogo de capas de livros da Biblioteca do Hendrigo." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Biblioteca pessoal</p>
+      <h1>Biblioteca do Hendrigo</h1>
+      <p class="lead">Catálogo visual das capas de livros, gerado a partir do inventário com miniaturas e metadados.</p>
+    </div>
+    <div class="search-row">
+      <input id="searchInput" type="search" placeholder="Buscar por nome, stem ou arquivo..." aria-label="Buscar catálogo" />
+      <p id="resultCount" class="result-count">Carregando inventário...</p>
+    </div>
+  </header>
+
+  <main>
+    <div id="cards" class="grid" aria-live="polite"></div>
+  </main>
+
+  <footer>
+    <p>Gerado localmente a partir de <code>data/processed/inventory.json</code>.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
